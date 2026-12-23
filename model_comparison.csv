@@ -1,0 +1,5 @@
+model,cv_mean,cv_std
+KNN (k=5),0.93,0.051
+SVC (RBF),0.92,0.051
+RandomForest,0.92,0.04
+LogisticRegression,0.91,0.0663

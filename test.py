@@ -1,3 +1,5 @@
+#this program is to check the Learned Weights of CGPA and IQ features
+
 import pickle
 import numpy as np
 
